@@ -1,45 +1,40 @@
 class Solution {
 public:
-int dx[4]={0,1,0,-1};
-int dy[4]={1,0,-1,0};
-int m;
-int n;
 
-void dfs(int row,int col,vector<vector<bool>> &vis,vector<vector<char>>& grid){
+    void dfs(int row, int col, vector<vector<char>>& grid, int m, int n,  vector<vector<bool>> &visited){
 
-vis[row][col]=true;
+         if (row < 0 || row >= m || col < 0 || col >= n || grid[row][col] == '0' || visited[row][col]) {
+        return;
+    }
 
-for(int i=0;i<4;i++){
-    int nrow=row+dx[i];
-    int ncol=col+dy[i];
+        visited[row][col]=true;
 
-    if (nrow >= 0 && nrow < m && ncol >= 0 && ncol < n
-    && grid[nrow][ncol] == '1' && !vis[nrow][ncol]) {
-    dfs(nrow, ncol, vis, grid);
-}
+       
 
-}
+        dfs(row,col+1,grid,m,n,visited);
+        dfs(row-1,col,grid,m,n,visited);
+        dfs(row+1,col,grid,m,n,visited);
+        dfs(row,col-1,grid,m,n,visited);
 
-}
+    }
+
     int numIslands(vector<vector<char>>& grid) {
-         m=grid.size();
-         n=grid[0].size();
+        int m=grid.size();
+        int n=grid[0].size();
 
-       vector<vector<bool>> vis(m, vector<bool>(n, false));
-
-        int cnt=0;
+        vector<vector<bool>>visited(m,vector<bool>(n,false));
+        int ans=0;
 
         for(int i=0;i<m;i++){
             for(int j=0;j<n;j++){
-                if(grid[i][j]=='1' && !vis[i][j]){
-                    cnt++;
-                    dfs(i,j,vis,grid);
-                    
+                if(grid[i][j]=='1' && visited[i][j]==false){
+                    dfs(i,j,grid,m,n,visited);
+                    ans++;
                 }
             }
         }
 
-        return cnt;
+       return ans;
         
     }
 };
