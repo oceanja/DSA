@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0820-find-eventual-safe-states](https://github.com/oceanja/Amazon/tree/master/0820-find-eventual-safe-states) |
 | [0893-all-nodes-distance-k-in-binary-tree](https://github.com/oceanja/Amazon/tree/master/0893-all-nodes-distance-k-in-binary-tree) |
 | [0922-possible-bipartition](https://github.com/oceanja/Amazon/tree/master/0922-possible-bipartition) |
+| [0994-rotting-oranges](https://github.com/oceanja/Amazon/tree/master/0994-rotting-oranges) |
 | [1005-univalued-binary-tree](https://github.com/oceanja/Amazon/tree/master/1005-univalued-binary-tree) |
 | [1035-cousins-in-binary-tree](https://github.com/oceanja/Amazon/tree/master/1035-cousins-in-binary-tree) |
 | [1036-rotting-oranges](https://github.com/oceanja/Amazon/tree/master/1036-rotting-oranges) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0940-fruit-into-baskets](https://github.com/oceanja/Amazon/tree/master/0940-fruit-into-baskets) |
 | [0967-minimum-falling-path-sum](https://github.com/oceanja/Amazon/tree/master/0967-minimum-falling-path-sum) |
 | [0980-unique-paths-iii](https://github.com/oceanja/Amazon/tree/master/0980-unique-paths-iii) |
+| [0994-rotting-oranges](https://github.com/oceanja/Amazon/tree/master/0994-rotting-oranges) |
 | [1036-rotting-oranges](https://github.com/oceanja/Amazon/tree/master/1036-rotting-oranges) |
 | [1137-height-checker](https://github.com/oceanja/Amazon/tree/master/1137-height-checker) |
 | [1219-path-with-maximum-gold](https://github.com/oceanja/Amazon/tree/master/1219-path-with-maximum-gold) |
@@ -457,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/oceanja/Amazon/tree/master/0733-flood-fill) |
 | [0967-minimum-falling-path-sum](https://github.com/oceanja/Amazon/tree/master/0967-minimum-falling-path-sum) |
 | [0980-unique-paths-iii](https://github.com/oceanja/Amazon/tree/master/0980-unique-paths-iii) |
+| [0994-rotting-oranges](https://github.com/oceanja/Amazon/tree/master/0994-rotting-oranges) |
 | [1036-rotting-oranges](https://github.com/oceanja/Amazon/tree/master/1036-rotting-oranges) |
 | [1219-path-with-maximum-gold](https://github.com/oceanja/Amazon/tree/master/1219-path-with-maximum-gold) |
 | [2015-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/oceanja/Amazon/tree/master/2015-determine-whether-matrix-can-be-obtained-by-rotation) |
