@@ -1,43 +1,52 @@
 class Solution {
 public:
-int n;
-int m;
-int  dfs(int row,int col,vector<vector<int>>& grid,vector<vector<bool>> &vis){
-    vis[row][col]=true;
-    int area=1;
 
-    int dx[4]={0,1,0,-1};
-    int dy[4]={1,0,-1,0};
-    for(int i=0;i<4;i++){
-        int nrow=row+dx[i];
-        int ncol=col+dy[i];
+int dfs(vector<vector<int>>& grid,int row,int col,vector<vector<bool>> &visited){
 
-        if(nrow>=0 && nrow<m && ncol>=0 && ncol<n && grid[nrow][ncol]==1 && !vis[nrow][ncol]){
-            area+=dfs(nrow,ncol,grid,vis);
-        }
-    }
+    int m=grid.size();
+    int n=grid[0].size();
 
-    return area; 
+    
+
+
+if(row<0 || row>=m || col<0 || col>=n || visited[row][col]==true || grid[row][col] == 0 ){
+    return 0;
 }
-    int maxAreaOfIsland(vector<vector<int>>& grid) {
-        m=grid.size();
-        n=grid[0].size();
-        int maxArea=0;
-        
 
-        vector<vector<bool>> vis(m,vector<bool>(n,false));
+visited[row][col]=true;
+int area = 1;
+
+area+=dfs(grid,row+1,col,visited);
+area+=dfs(grid,row-1,col,visited);
+area+=dfs(grid,row,col+1,visited);
+area+=dfs(grid,row,col-1,visited);
+
+return area;
+
+
+}
+
+
+    int maxAreaOfIsland(vector<vector<int>>& grid) {
+
+        int m=grid.size();
+        int n=grid[0].size();
+        vector<vector<bool>> visited(m,vector<bool>(n,false));
+
+        int maxArea=0;
 
         for(int i=0;i<m;i++){
             for(int j=0;j<n;j++){
-                if(grid[i][j]==1 && !vis[i][j]){
-                    int area =dfs(i,j,grid,vis);
-                    maxArea=max(maxArea,area);
+                if(grid[i][j]==1 && !visited[i][j]){
+                   int area = dfs(grid,i,j,visited);
+                   maxArea=max(maxArea,area);
                 }
             }
         }
 
         return maxArea;
-        
+
+       
         
     }
 };
