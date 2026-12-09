@@ -1,49 +1,73 @@
 class Solution {
 public:
 
- void dfs(int node, vector<vector<int>> &adj, vector<bool> &visited, long long &cnt){
+vector<int> parent;
+vector<int> rank;
 
-    visited[node]=true;
-    cnt++;
+int find(int x){
 
-    for(int &v:adj[node]){
-
-        if(!visited[v]){
-            dfs(v,adj,visited,cnt);
-        }
-
+    if(x==parent[x]){
+        return x;
     }
 
-    return ;
+    return parent[x]=find(parent[x]);
+}
 
 
+void Union(int x,int y){
 
+    int x_parent=find(x);
+    int y_parent=find(y);
+
+    if(x_parent==y_parent){
+        return;
+    }
+
+    if(rank[x_parent]>rank[y_parent]){
+        parent[y_parent]=x_parent;
+    }
+
+    else if(rank[x_parent]<rank[y_parent]){
+        parent[x_parent]=y_parent;
+    }
+
+    else{
+         parent[y_parent]=x_parent;
+         rank[x_parent]++;
+    }
+
+    return;
 }
     long long countPairs(int n, vector<vector<int>>& edges) {
+        parent.resize(n);
+        rank.resize(n,0);
 
-        vector<vector<int>> adj(n);
+        for(int i=0;i<n;i++){
+            parent[i]=i;
+        }
 
-        for(auto &edge: edges){
+        for(auto &edge:edges){
             int u=edge[0];
             int v=edge[1];
 
-            adj[u].push_back(v);
-            adj[v].push_back(u);
+            Union(u,v);
         }
 
-        vector<bool> visited(n,false);
+        unordered_map<int,int>mpp;
+
+        for(int i=0;i<n;i++){
+            int Parent=find(i);
+            mpp[Parent]++;
+        }
 
         long long remainingNodes=n;
         long long result=0;
 
-        for(int i=0;i<n;i++){
-            if(!visited[i]){
-                long long count=0;
-                dfs(i,adj,visited,count);
-                result+=(count)*(remainingNodes-count);
-                remainingNodes-=count;
-                
-            }
+        for(auto &it:mpp){
+            int cnt=it.second;
+
+            result+=(cnt)*(remainingNodes-cnt);
+            remainingNodes-=cnt;
         }
 
         return result;
