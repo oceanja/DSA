@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0652-find-duplicate-subtrees](https://github.com/oceanja/Amazon/tree/master/0652-find-duplicate-subtrees) |
 | [0695-max-area-of-island](https://github.com/oceanja/Amazon/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/oceanja/Amazon/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/oceanja/Amazon/tree/master/0743-network-delay-time) |
 | [0744-network-delay-time](https://github.com/oceanja/Amazon/tree/master/0744-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/oceanja/Amazon/tree/master/0785-is-graph-bipartite) |
 | [0801-is-graph-bipartite](https://github.com/oceanja/Amazon/tree/master/0801-is-graph-bipartite) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0617-merge-two-binary-trees](https://github.com/oceanja/Amazon/tree/master/0617-merge-two-binary-trees) |
 | [0695-max-area-of-island](https://github.com/oceanja/Amazon/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/oceanja/Amazon/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/oceanja/Amazon/tree/master/0743-network-delay-time) |
 | [0744-network-delay-time](https://github.com/oceanja/Amazon/tree/master/0744-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/oceanja/Amazon/tree/master/0785-is-graph-bipartite) |
 | [0801-is-graph-bipartite](https://github.com/oceanja/Amazon/tree/master/0801-is-graph-bipartite) |
@@ -532,6 +534,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/oceanja/Amazon/tree/master/0023-merge-k-sorted-lists) |
 | [0347-top-k-frequent-elements](https://github.com/oceanja/Amazon/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/oceanja/Amazon/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0743-network-delay-time](https://github.com/oceanja/Amazon/tree/master/0743-network-delay-time) |
 | [0744-network-delay-time](https://github.com/oceanja/Amazon/tree/master/0744-network-delay-time) |
 | [0778-reorganize-string](https://github.com/oceanja/Amazon/tree/master/0778-reorganize-string) |
 | [0803-cheapest-flights-within-k-stops](https://github.com/oceanja/Amazon/tree/master/0803-cheapest-flights-within-k-stops) |
@@ -617,6 +620,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Shortest Path
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/oceanja/Amazon/tree/master/0743-network-delay-time) |
 | [0744-network-delay-time](https://github.com/oceanja/Amazon/tree/master/0744-network-delay-time) |
 | [0803-cheapest-flights-within-k-stops](https://github.com/oceanja/Amazon/tree/master/0803-cheapest-flights-within-k-stops) |
 | [1456-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/oceanja/Amazon/tree/master/1456-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
@@ -660,6 +664,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/oceanja/Amazon/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/oceanja/Amazon/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/oceanja/Amazon/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/oceanja/Amazon/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/oceanja/Amazon/tree/master/0785-is-graph-bipartite) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/oceanja/Amazon/tree/master/1319-number-of-operations-to-make-network-connected) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/oceanja/Amazon/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
@@ -675,4 +680,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/oceanja/Amazon/tree/master/0785-is-graph-bipartite) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/oceanja/Amazon/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
